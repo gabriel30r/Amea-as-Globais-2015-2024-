@@ -1,41 +1,66 @@
-# Análise de Ameaças Cibernéticas Globais (2015–2024)
+# 🧩 Análise de Ameaças Cibernéticas Globais (2015–2024)
 
-## Descrição  
-Notebook que realiza uma análise exploratória de dados (EDA) sobre incidentes de segurança cibernética globais entre 2015 e 2024. O objetivo é identificar padrões e tendências em tipos de ataques, vulnerabilidades exploradas, setores mais afetados e impacto financeiro.
+## 📘 Visão Geral  
+Este projeto apresenta uma análise exploratória de dados sobre ameaças cibernéticas globais ocorridas entre 2015 e 2024. A investigação identifica padrões de ataques, vulnerabilidades mais comuns, setores mais afetados e impactos financeiros.  
+A análise foi realizada em Python (Google Colab) e acompanhada por uma **apresentação em slides** para comunicar insights e discutir soluções.
 
-## Principais Análises  
-- Limpeza e preparação dos dados;  
-- Evolução temporal dos ataques (por ano);  
-- Distribuição geográfica dos incidentes;  
-- Tipos mais comuns de ataques (ex: phishing, malware, ransomware);  
-- Vulnerabilidades mais exploradas;  
-- Setores (indústrias) mais visados pelas ameaças;  
-- Estimativa de perdas financeiras associadas a cada incidente;  
-- Eficácia de mecanismos de defesa (firewalls, criptografia, etc.).
+---
 
-## Tecnologias Utilizadas  
-- Python  
-- Pandas, NumPy para manipulação de dados  
-- Matplotlib / Seaborn / Plotly para visualizações  
+## 🎯 Objetivos  
+- Mapear a evolução das ameaças cibernéticas ao longo dos anos;  
+- Identificar vulnerabilidades técnicas e comportamentais;  
+- Avaliar setores e regiões mais afetados;  
+- Comparar mecanismos de defesa e tempo médio de resolução;  
+- Propor soluções práticas baseadas nos dados analisados.
 
-## Resultados Esperados  
-- Gráficos de linha mostrando a evolução anual dos ataques;  
-- Barras comparativas de tipos de ataque e vulnerabilidades;  
-- Mapas ou heatmaps para ilustrar a distribuição geográfica;  
-- Insights sobre quais regiões ou indústrias são mais vulneráveis;  
-- Análise de custo financeiro das ameaças para diferentes anos.
+---
 
-## Conclusões e Insights  
-- Identificação de possíveis picos de ataques em certos anos;  
-- Vulnerabilidades críticas que requerem atenção prioritária;  
-- Mecanismos de defesa subutilizados ou pouco eficazes;  
-- Recomendação de práticas para fortalecer a segurança com base nos dados históricos.
+## 🧪 Tecnologias Utilizadas  
+- **Python**  
+- **Pandas / NumPy** — Tratamento e organização dos dados  
+- **Matplotlib / Seaborn / Plotly** — Visualizações  
+- **Google Colab**  
+- Dataset público contendo incidentes globais (2015–2024)
 
-## Futuras Extensões  
-- Construção de modelos preditivos para antecipar ataques futuros;  
-- Aplicação de técnicas de Machine Learning para classificação de incidentes;  
-- Integração de fontes de dados externas (ex: relatórios de segurança, CVEs);  
-- Dashboard interativo para visualização em tempo real.
+---
 
+## 📊 Análises Realizadas  
+- Tipos de ataque por ano (DDoS, ransomware, SQL Injection etc.);  
+- Vulnerabilidades mais exploradas (zero-day, senhas fracas, sistemas desatualizados);  
+- Distribuição global de incidentes por país;  
+- Setores mais atingidos financeiramente (TI, bancário, varejo, governo);  
+- Comparação entre mecanismos de defesa e tempo médio de resolução;  
+- Impacto da falta de conscientização em segurança digital.
 
+---
 
+## 💡 Principais Insights  
+- **Queda significativa em ataques DDoS e SQL Injection** devido ao fortalecimento de defesas.  
+- **Zero-day e falhas humanas** continuam entre as maiores causas de incidentes graves.  
+- **Brasil** concentra alto volume de ataques ligados a senhas fracas.  
+- **Europa** registra maior incidência de vulnerabilidades zero-day.  
+- Mecanismos de defesa baseados em **criptografia** apresentam maior tempo de resolução.  
+- Setores de **TI e Bancário** são os mais atacados por armazenarem dados de alto valor.
+
+---
+
+## 🎤 Apresentação em Slides  
+O projeto contou com uma **apresentação final**, utilizada para:  
+- Demonstrar visualmente os principais resultados;  
+- Destacar problemas e implicações;  
+- Propor soluções educacionais, técnicas e corporativas;  
+- Relacionar os dados com conceitos como **CIA (Confidencialidade, Integridade e Disponibilidade)**.
+
+---
+
+## 🚀 Recomendações  
+**Para o público:**  
+- Conscientização em segurança cibernética  
+- Uso de senhas fortes e autenticação multifator (MFA)  
+- Atualização frequente de softwares  
+
+**Para empresas:**  
+- Testes de estresse para reduzir vulnerabilidades zero-day  
+- Fortalecimento de defesas e políticas de segurança  
+- Uso de IA para detecção e prevenção de ataques  
+- Adoção contínua de práticas de segurança digital
