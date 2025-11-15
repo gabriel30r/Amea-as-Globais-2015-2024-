@@ -17,13 +17,6 @@ Notebook que realiza uma análise exploratória de dados (EDA) sobre incidentes 
 - Python  
 - Pandas, NumPy para manipulação de dados  
 - Matplotlib / Seaborn / Plotly para visualizações  
-- (Se houver) bibliotecas adicionais para mapeamento geográfico como GeoPandas ou Folium  
-
-## Instruções para Executar  
-1. Abra o notebook no Google Colab;  
-2. Certifique-se de ter acesso ao dataset (se estiver hospedado no Google Drive, monte-o no Colab);  
-3. Execute as células em sequência para reproduzir a análise;  
-4. Para gerar os gráficos, mantenha as dependências instaladas (ex: `!pip install pandas seaborn matplotlib`).
 
 ## Resultados Esperados  
 - Gráficos de linha mostrando a evolução anual dos ataques;  
